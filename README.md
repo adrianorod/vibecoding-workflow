@@ -8,6 +8,14 @@ Cada etapa do processo é executada por um par de agentes especializados: um que
 
 ---
 
+## Como usar?
+
+1. Copie os arquivos da pasta .claude para dentro de seu projeto. Isso fará com que os comandos comecem a aparecer no seu Claude Code.
+
+Obs.: se não usar Claude, dá pra renomear a pasta .claude -> .agents. Funciona com qualquer outro CLI (Copilot, Codex, Gemini, Opencode, etc.)
+
+2. Modifique as instruções das skills de acordo com suas necessidades. Esses arquivos daqui são apenas exemplos genéricos de uso, não se aplicam a todos os projetos. Entenda quais são as suas necessidades, use os arquivos de inspiração e personalize com suas instruções.
+
 ## Comandos disponíveis
 
 | Comando | Descrição |
@@ -157,14 +165,3 @@ Com `CLAUDE.md` e documentação bem mantida, o contexto é explícito e duráve
 O processo pode ser melhorado e personalizado de acordo com suas necessidades.
 
 Os testes manuais, por exemplo, poderiam ser substituídos por testes E2E (playwright, Chrome Devl Tools MCP, etc.).
-
-## Não uso CLAUDE, o que faço???
-
-Se você não usa Claude, mas usa outros tipos de agente de código, esses processos podem ser portados para eles que funcionarão da mesma maneira!
-
-- Apenas renomeie o seu arquivo CLAUDE.md -> AGENTS.md;
-- Renomeie a pasta .claude -> .agents
-
-Prontinho! Suas skills e agentes estarão todas disponíveis no seu agente preferido. Compatível com Codex CLI, Copilot CLI, Gemini CLI e Opencode!
-
-Happy coding e deixe seu feedback!
